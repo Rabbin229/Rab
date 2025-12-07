@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Carte personnalisée</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&family=Dancing+Script:wght@600&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <!-- SECTION PHOTO -->
+    <header class="hero">
+        <div class="stars"></div>
+        <img src="Rabbin.jpg" alt="Photo de la personne" class="profile-photo">
+        <h1>Pour Ma honey</h1>
+        <h2>💖 Joyeux anniversaire 💖</h2>
+    </header>
+
+    <!-- MESSAGE DE SOUHAIT -->
+    <section class="message">
+        <p class="dedicace">
+            Voici un message spécial pour toi :  
+            Joyeux anniversaire, ma belle ! 🎂✨
+
+Aujourd'hui, c'est bien plus qu'une date sur un calendrier. C'est la célébration de toi, de ton incroyable parcours, de cette personne lumineuse que tu es devenue et que tu continues d'être, jour après jour. Une année de plus, c'est une nouvelle page qui s'écrit dans ton histoire, et je suis tellement fière et heureuse d'en faire partie.
+
+Tu as cette force douce, cette énergie qui redonne le sourire, cette présence qui réchauffe les cœurs. Tu es celle qui écoute sans juger, qui rit aux éclats au moindre prétexte, qui transforme les moments simples en souvenirs précieux. Tu as le don de rendre la vie plus légère et plus belle, et c'est ça, ton super-pouvoir !
+
+Pour cette nouvelle année, je te souhaite :
+
+· Des éclats de rire qui résonnent jusqu'au fond de l'âme
+· Des rêves que tu oses enfin attraper à deux mains.  Des rencontres qui t'inspirent et te font grandir
+· Des petits bonheurs cachés dans le quotidien, comme des cadeaux-surprise
+· La confiance de toujours suivre ton intuition, ta boussole intérieure
+· Une santé de fer (et quelques desserts sans culpabilité !)
+· L'amour sous toutes ses formes, et surtout, celui que tu te portes à toi-même
+· Des projets qui te font vibrer et des réussites à ta mesure
+
+Sache que tu n'es pas seule. Quels que soient les sommets que tu souhaites atteindre, les défis que tu choisis de relever ou simplement les jours où tu as besoin d'un coussin moelleux et d'une écoute attentive, je serai là. Parce que ton bonheur compte, parce que ton sourire est contagieux, et parce qu'une amie comme toi, ça se célèbre à tous les âges.
+
+Prends cette journée pour toi. Sois gâtée, choyée, admirée. Tu le mérites plus que tout. Fais des étincelles, rayonne comme tu sais si bien le faire, et savoure chaque instant.
+
+Bonne année de vie, ma chère amie. Puisse-t-elle t'apporter tout ce que ton cœur désire, et même un peu plus. Je t'embrasse très fort, 
+
+🎉 **Que cette nouvelle année t'apporte autant de joie que tu en offres autour de toi !
+
+        </p>
+    </section>
+
+    <!-- SECTION MUSIQUE -->
+    <section class="music">
+        <h3>🎶 La chanson qui te ressemble 🎶</h3>
+        <audio controls>
+            <source src="Axel Merryl_ZONE (Feat Kim)(MP3_160K).mp3" type="audio/mp3">
+        </audio>
+        <p class="song-desc">J’ai choisi cette chanson parce qu’elle représente parfaitement ton image.</p>
+    </section>
+
+    <!-- QUIZ -->
+    <section class="quiz">
+        <h3>✨ Petit jeu pour toi ✨</h3>
+        <form id="quizForm">
+            <div class="question">
+                <p>1. Quelle est la passion secrète de Rabbin ?</p>
+                <label><input type="radio" name="q1" value="A"> La peinture</label>
+                <label><input type="radio" name="q1" value="B"> La cuisine</label>
+                <label><input type="radio" name="q1" value="C"> Le jardinage</label>
+            </div>
+            <div class="question">
+                <p>2. Quelle est la couleur préférée de Rabbin ?</p>
+                <label><input type="radio" name="q1" value="A"> Le noir</label>
+                <label><input type="radio" name="q1" value="B"> Le bleu</label>
+                <label><input type="radio" name="q1" value="C"> Le rouge</label>
+            </div>
+            <div class="question">
+                <p>3. Quel est le plat préféré de Rabbin ?</p>
+                <label><input type="radio" name="q1" value="A"> Spaghetti</label>
+                <label><input type="radio" name="q1" value="B"> Riz au gras</label>
+                <label><input type="radio" name="q1" value="C"> Atassi</label>
+            </div>
+            <div class="question">
+                <p>4.Selon vous quel âge j'ai cette année ?</p>
+                <label><input type="radio" name="q1" value="A"> 18ans</label>
+                <label><input type="radio" name="q1" value="B"> 19ans</label>
+                <label><input type="radio" name="q1" value="C"> 20ans</label>
+            </div>
+
+
+            <!-- Tu pourras dupliquer pour d’autres questions -->
+
+            <button type="button" onclick="checkAnswers()">Vérifier les réponses</button>
+
+        </form>
+
+        <p id="result"></p>
+    </section>
+
+<script src="script.js"></script>
+</body>
+<!-- FOOTER -->
+<footer class="footer">
+    <p>Retrouver Rabbin sur les réseaux :</p>
+
+    <div class="social-links">
+        <a href="https://youtube.com/@angeavadja?si=aODWtT-k4Pn_UQaq" target="_blank">
+            <img src="youtube.png" alt="YouTube">
+        </a>
+
+        <a href="https://www.facebook.com/share/1AgFyEm2e2/" target="_blank">
+            <img src="facebook.png" alt="Facebook">
+        </a>
+
+        <a href="https://wa.me/0157482279" target="_blank">
+            <img src="whatsapp.png" alt="WhatsApp">
+        </a>
+
+        <a href="https://www.instagram.com/angeavadja?igsh=MTVsbGU3a2VlcjFtZg==" target="_blank">
+            <img src="insta.png" alt="Instagram">
+        </a>
+    </div>
+
+    <p class="copyright">© 2025 – Créé avec ❤ par Rabbin</p>
+</footer>
+
+
+</html>
